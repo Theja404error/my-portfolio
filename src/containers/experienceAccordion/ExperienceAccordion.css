@@ -1,5 +1,10 @@
 .experience-accord {
-  margin: 50px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  flex: 1;
+  box-sizing: border-box;
 }
 
 .accord-panel {
